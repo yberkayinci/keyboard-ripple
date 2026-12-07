@@ -1,5 +1,6 @@
 # KeyRipple
 
+[![tests](https://github.com/yberkayinci/keyboard-ripple/actions/workflows/tests.yml/badge.svg)](https://github.com/yberkayinci/keyboard-ripple/actions/workflows/tests.yml)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Windows 10/11](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-lightgrey)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
